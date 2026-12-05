@@ -1,5 +1,9 @@
 # Gold or Bitcoin: One Line, One Year Out
 
+[![make.fun](https://make.fun/badge/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223.svg)](https://make.fun/competitions/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223)
+[![rank](https://make.fun/badge/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223/bento14/gold-or-bitcoin-one-year-out/rank.svg)](https://make.fun/competitions/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223)
+[![reward](https://make.fun/badge/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223/bento14/gold-or-bitcoin-one-year-out/reward.svg)](https://make.fun/competitions/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223)
+
 Entry for the Make.fun bounty
 [u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223](https://make.fun/competitions/u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223).
 

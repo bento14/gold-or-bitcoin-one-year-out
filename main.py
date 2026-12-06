@@ -1,20 +1,30 @@
 #!/usr/bin/env python3
-"""Gold or Bitcoin, one year out — v2.
+"""Gold or Bitcoin, one year out — v2 (second editing pass).
 
-Writes one line of plain text to /output/entry.txt: the pick
-(Bitcoin) and the reason (its new-supply growth now trails gold
-mining's), plus the risk the pick carries.
+Same 137-character verdict as the first pass, assembled from its
+semantic parts instead of one literal: the pick, the supply-flow
+comparison that justifies it, and the drawdown risk it carries.
 """
 
 import os
 
-LINE = "Bitcoin: issuance under 1% a year beats gold mining at ~1.6%, so the scarcer asset holds value best \u2014 if you can ride out a 30% drawdown."
+PARTS = {
+    "pick": "Bitcoin",
+    "mechanism": "issuance under 1% a year beats gold mining at ~1.6%",
+    "claim": "the scarcer asset holds value best",
+    "risk": "if you can ride out a 30% drawdown",
+}
+
+
+def build_line(parts):
+    head = "{pick}: {mechanism}, so {claim}".format(**parts)
+    return "{head} \u2014 {risk}.".format(head=head, risk=parts["risk"])
 
 
 def main():
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(LINE)
+        f.write(build_line(PARTS))
 
 
 if __name__ == "__main__":

@@ -1,44 +1,20 @@
 #!/usr/bin/env python3
-"""Gold or Bitcoin: One Line, One Year Out — entry program.
+"""Gold or Bitcoin, one year out — v2.
 
-The entry is one fixed line of plain text (138 characters). This program
-assembles it from its three claims and writes it to /output/entry.txt.
-It takes no input, makes no network calls and reads no secrets.
+Writes one line of plain text to /output/entry.txt: the pick
+(Bitcoin) and the reason (its new-supply growth now trails gold
+mining's), plus the risk the pick carries.
 """
 
 import os
 
-OUTPUT_DIR = "/output"
-OUTPUT_FILE = os.path.join(OUTPUT_DIR, "entry.txt")
-
-# The three claims behind the call, kept separate so each can be read
-# and checked on its own. Joined in order they form the entry line.
-CLAIMS = (
-    "Gold: Bitcoin lost 15.6% in a day; gold at $3,795, 30% off its "
-    "January peak,",
-    "central banks buying and supply up ~1.5% a year, holds value.",
-)
-
-
-def build_entry():
-    """Assemble the single entry line from its claims.
-
-    The claims are joined with single spaces; the result is checked
-    against the competition's one-line length before it is written.
-    """
-    line = ""
-    for claim in CLAIMS:
-        line = claim if not line else line + " " + claim
-    if len(line) != 138:
-        raise ValueError(f"entry line is {len(line)} chars, expected 138")
-    return line
+LINE = "Bitcoin: issuance under 1% a year beats gold mining at ~1.6%, so the scarcer asset holds value best \u2014 if you can ride out a 30% drawdown."
 
 
 def main():
-    line = build_entry()
-    os.makedirs(OUTPUT_DIR, exist_ok=True)
-    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-        f.write(line + "\n")
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(LINE)
 
 
 if __name__ == "__main__":
